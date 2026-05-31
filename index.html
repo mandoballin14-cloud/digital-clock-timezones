@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock - Multiple Timezones</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>World Time</h1>
+        <p class="subtitle">Current time in different timezones</p>
+        
+        <div class="clock-grid">
+            <div class="clock-card">
+                <div class="timezone-name">New York</div>
+                <div class="timezone-abbr">EST/EDT</div>
+                <div class="time" id="ny-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">London</div>
+                <div class="timezone-abbr">GMT/BST</div>
+                <div class="time" id="london-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Paris</div>
+                <div class="timezone-abbr">CET/CEST</div>
+                <div class="time" id="paris-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Dubai</div>
+                <div class="timezone-abbr">GST</div>
+                <div class="time" id="dubai-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Tokyo</div>
+                <div class="timezone-abbr">JST</div>
+                <div class="time" id="tokyo-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Sydney</div>
+                <div class="timezone-abbr">AEDT/AEST</div>
+                <div class="time" id="sydney-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Los Angeles</div>
+                <div class="timezone-abbr">PST/PDT</div>
+                <div class="time" id="la-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Singapore</div>
+                <div class="timezone-abbr">SGT</div>
+                <div class="time" id="singapore-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">India</div>
+                <div class="timezone-abbr">IST</div>
+                <div class="time" id="india-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">São Paulo</div>
+                <div class="timezone-abbr">BRT</div>
+                <div class="time" id="saopaulo-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Moscow</div>
+                <div class="timezone-abbr">MSK</div>
+                <div class="time" id="moscow-time">--:--:--</div>
+            </div>
+
+            <div class="clock-card">
+                <div class="timezone-name">Bangkok</div>
+                <div class="timezone-abbr">ICT</div>
+                <div class="time" id="bangkok-time">--:--:--</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="toggle-format">Toggle 24H/12H</button>
+            <button id="add-timezone">Add Custom Timezone</button>
+        </div>
+
+        <div class="local-time">
+            <p>Your Local Time:</p>
+            <div class="time" id="local-time">--:--:--</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
